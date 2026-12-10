@@ -23,3 +23,7 @@ The documentary focuses on the little-known "Casa Francesa" in the port of Mar d
 ## Credits
 
 FLUCTUAT NEC MERGITUR — **Direction:** Santiago Álvaro, David Bressan, Martín Virgili — With the support of the Fondo Nacional de las Artes — **Original music:** Martín Virgili — **Steadicam:** "Peter" Triviño — **Aerial footage:** Jonathan Hoxmark — **Mastering and sound:** Guido Sabato — **Musicians:** Sebastián Bauer, Mariano Losi, Gastón Mazières — **Graphic design:** Mario Gemín
+
+## Related links
+
+- [Fluctuat nec mergitur · video](https://vimeo.com/104810882)

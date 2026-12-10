@@ -102,3 +102,8 @@ Ricardo Manocchio
 Eduardo Mayer
 
 **Voluntarios y colaboraciones**
+
+## Enlaces relacionados con el proyecto
+
+- [«Los sonidos también son parte de la identidad del puerto»](https://www.lacapitalmdp.com/los-sonidos-tambien-son-parte-de-la-identidad-del-puerto/)
+- [San Antonino · CEAC, UTN Mar del Plata](https://ceac.mdp.utn.edu.ar/proyectos/san-antonino/)

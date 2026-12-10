@@ -76,3 +76,8 @@ San Antonino es un proyecto musical con una fuerte impronta patrimonial, moviliz
 El proyecto reunió a más de 150 colaboradores y colaboradoras entre ensambles, tripulaciones y equipos técnicos.
 
 **Apoyan:** Negra40, UTN – Mar del Plata, UNTREF, Museo de Arte Contemporáneo MAR, Consorcio Portuario, Escuela Nacional de Pesca «Luis Piedra Buena», Astillero SPI, ANAMORA, Leonardo Da Vinci, Escuela de Vuelo Aeroclub Mar del Plata, Creciente.
+
+## Enlaces relacionados con el proyecto
+
+- [Los sonidos de San Antonino unieron otra vez al puerto de Mar del Plata](https://www.0223.com.ar/nota/2021-12-5-16-32-0-los-sonidos-de-san-antonino-unieron-otra-vez-al-puerto-de-mar-del-plata)
+- [San Antonino III · CEAC, UTN Mar del Plata](https://ceac.mdp.utn.edu.ar/proyectos/san-antonino-iii/)

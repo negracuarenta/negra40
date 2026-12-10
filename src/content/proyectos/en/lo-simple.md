@@ -70,3 +70,7 @@ Presentation of a book of drawings
 
 10:00 pm. Creciente
 Concierto Circular
+
+## Related links
+
+- [Lo simple · CEAC, UTN Mar del Plata](https://ceac.mdp.utn.edu.ar/proyectos/lo-simple/)

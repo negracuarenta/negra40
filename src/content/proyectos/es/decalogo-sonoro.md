@@ -59,3 +59,12 @@ Podemos pensar la escucha como una superficie inerme a ser marcada, presionada, 
 
 ### Rodolfo Acosta
 Compositor, improvisador, docente. Ha estudiado teoría y composición musical en Colombia, Uruguay, Francia, EE. UU., México y Países Bajos, con Coriún Aharonián, Graciela Paraskevaídis, Klaus Huber, entre otros.
+
+## Enlaces relacionados con el proyecto
+
+- [Cortos, arte sonoro y música experimental, virtual, desde el Museo MAR](https://www.lacapitalmdp.com/cortos-arte-sonoro-y-musica-experimental-virutal-desde-el-museo-mar/)
+- [Cortos, arte sonoro y música experimental virtual en el Museo MAR](https://www.0223.com.ar/nota/2020-5-29-11-19-0-cortos-arte-sonoro-y-musica-experimental-virtual-el-museo-mar)
+- [Decálogo Sonoro, 4ª entrega · Museo MAR](https://www.gba.gob.ar/cultura/museomar/noticias/mar_adentro_dec%C3%A1logo_sonoro_4%C2%B0_entrega)
+- [Decálogo Sonoro, 8ª entrega · Museo MAR](https://www.gba.gob.ar/cultura/museomar/noticias/mar_adentro_dec%C3%A1logo_sonoro_8%C2%BA_entrega)
+- [Decálogo Sonoro, 9ª entrega · Museo MAR](https://www.gba.gob.ar/cultura/museomar/noticias/mar_adentro_dec%C3%A1logo_sonoro_9%C2%B0_entrega)
+- [Decálogo Sonoro, 10ª entrega · Museo MAR](https://www.gba.gob.ar/cultura/museomar/noticias/mar_adentro_dec%C3%A1logo_sonoro_10%C2%B0_entrega)

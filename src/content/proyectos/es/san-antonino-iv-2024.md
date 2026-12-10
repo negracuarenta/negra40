@@ -63,6 +63,7 @@ Andante de sirenas con marcato de trompas y silbatos. Vocazioni animate de las e
 - **Video:** Matías Tazza, Ignacio Espinosa, Lucila Dovao
 - **Sonido:** Federico Cavilla
 
-## Prensa
+## Enlaces relacionados con el proyecto
 
 - ["Emotiva representación de la singular obra 'San Antonino' en el puerto"](https://www.lacapitalmdp.com/emotiva-representacion-de-la-singular-obra-san-antonino-en-el-puerto/)
+- [San Antonino 4 · CEAC, UTN Mar del Plata](https://ceac.mdp.utn.edu.ar/proyectos/san-antonino-4/)

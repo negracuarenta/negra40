@@ -78,3 +78,8 @@ Para mayor información: http://martinvirgili.com.ar/colaboraciones/musica-naran
 Actriz, directora, autora y productora de la compañía teatral profesional «La Mezcla», con base en Francia (Occitania-Aveyron). Profesional del teatro desde hace más de 20 años, la mayor parte de su actividad se desarrolló en París y la región parisina. Llegó a Aveyron (sur de Francia) hace 5 años. Trabajó con varios directores como actriz, actuando para el teatro y también para la radio (obras radiofónicas de France Culture-Radio Nacional). Como directora trabajó con un montón de grupos de todos los estilos y todas las edades. Trabajó también como profesora de teatro en estructuras institucionales (talleres de práctica teatral en la universidad del espectáculo de Valence, talleres de la escuela del teatro Nacional «La Comédie de Valence», opciones de práctica teatral del bachillerato artístico…) y también en estructuras independientes, compañías teatrales, escuelas profesionales de formación artística de teatro e interpretación musical, MJC (casas de educación popular)…
 
 En enero de 2019 recibió el premio anual de los Talentos del Aveyron, categoría creación.
+
+## Enlaces relacionados con el proyecto
+
+- [Música Naranja · video](https://vimeo.com/786540902)
+- [Fluxclub 2021-22 · Antic Teatre, Barcelona](https://www.anticteatre.com/events/event/habitual-video-team-fluxclub-2021-22-11/?lang=es)

@@ -23,3 +23,7 @@ El documental se centra en la desconocida "Casa Francesa" del puerto de Mar del 
 ## Ficha técnica
 
 FLUCTUAT NEC MERGITUR — **Realización:** Santiago Álvaro, David Bressan, Martín Virgili — Con el apoyo del Fondo Nacional de las Artes — **Música original:** Martín Virgili — **Steady cam:** "Peter" Triviño — **Imágenes aéreas:** Jonathan Hoxmark — **Masterización y sonido:** Guido Sabato — **Músicos:** Sebastián Bauer, Mariano Losi, Gastón Mazières — **Diseño gráfico:** Mario Gemín
+
+## Enlaces relacionados con el proyecto
+
+- [Fluctuat nec mergitur · video](https://vimeo.com/104810882)

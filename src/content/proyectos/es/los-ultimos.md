@@ -34,6 +34,8 @@ Film documental (46 min) que retrata la vida de los últimos pescadores artesana
 
 Más información: [mdp.utn.edu.ar/novedad/los-ultimos](https://mdp.utn.edu.ar/novedad/los-ultimos/)
 
-## Prensa
+## Enlaces relacionados con el proyecto
 
 - ["Documental cuenta una actividad que desaparece: la de los pescadores de las lanchas amarillas"](https://www.lacapitalmdp.com/documental-cuenta-una-actividad-que-desaparece-la-de-los-pescadores-de-las-lanchas-amarillas/)
+- [Los últimos (2023) · tráiler](https://vimeo.com/916832928)
+- [Los últimos · CEAC, UTN Mar del Plata](https://ceac.mdp.utn.edu.ar/proyectos/los-ultimos/)

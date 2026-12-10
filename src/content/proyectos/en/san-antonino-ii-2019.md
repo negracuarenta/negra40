@@ -46,3 +46,8 @@ For more information: [martinvirgili.com.ar/proyectos/san-antonino](http://marti
 
 **2018 recording**
 Photo: Horacio Volpato
+
+## Related links
+
+- [Más de cincuenta artistas harán sonar en el Puerto la obra San Antonino II](https://www.lacapitalmdp.com/mas-de-cincuenta-artistas-haran-sonar-en-el-puerto-la-obra-san-antonino-ii/)
+- [San Antonino II · CEAC, UTN Mar del Plata](https://ceac.mdp.utn.edu.ar/proyectos/san-antonino-ii/)

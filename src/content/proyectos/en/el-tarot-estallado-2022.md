@@ -49,3 +49,7 @@ We'll approach the tarot carefully, the way one approaches a book: a book made o
 - **Yo no sé qué me harán tus cartas** — Página 12, by Guadalupe Treibel
 - **The Tango Tarot** — The Cartomancer Magazine (USA)
 - ["An unusual tarot combining tango, visual arts and cartomancy"](https://www.clarin.com/viva/crean-insolito-tarot-combina-tango-artes-visuales-cartomancia_0_ekwMl5_88.html) — Clarín (in Spanish)
+
+## Related links
+
+- [El tarot estallado · CEAC, UTN Mar del Plata](https://ceac.mdp.utn.edu.ar/obras/el-tarot-estallado/)

@@ -61,7 +61,7 @@ Photos (beach chant): Maximiliano Gutiérrez. Photos (staged concert): Gustavo F
 
 Premiere video: [part 1](https://player.vimeo.com/video/665207242) and [part 2](https://player.vimeo.com/video/663046735) on Vimeo.
 
-## Press
+## Related links
 
 - ["The musical work 'La caída del Marcelina de Ciriza' premieres at Museo MAR"](https://www.lacapitalmdp.com/estrena-en-el-museo-mar-la-obra-musical-la-caida-del-marcelina-de-ciriza/) (in Spanish)
 - ["The staged concert 'La caída del Marcelina de Ciriza' comes to Museo MAR"](https://www.0223.com.ar/nota/2021-12-10-12-58-0-el-concierto-escenico-la-caida-del-marcelina-de-ciriza-llega-al-museo-mar) (in Spanish)

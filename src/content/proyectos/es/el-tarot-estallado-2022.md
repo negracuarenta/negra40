@@ -49,3 +49,7 @@ Vamos a acercarnos cuidadosamente al tarot del mismo modo que a un libro: un lib
 - **Yo no sé qué me harán tus cartas** — Página 12, por Guadalupe Treibel
 - **The Tango Tarot** — The Cartomancer Magazine (USA)
 - ["Crean un insólito tarot que combina tango, artes visuales y cartomancia"](https://www.clarin.com/viva/crean-insolito-tarot-combina-tango-artes-visuales-cartomancia_0_ekwMl5_88.html) — Clarín
+
+## Enlaces relacionados con el proyecto
+
+- [El tarot estallado · CEAC, UTN Mar del Plata](https://ceac.mdp.utn.edu.ar/obras/el-tarot-estallado/)

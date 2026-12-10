@@ -78,3 +78,8 @@ For more information: http://martinvirgili.com.ar/colaboraciones/musica-naranja/
 Actress, director, author and producer of the professional theater company "La Mezcla," based in France (Occitania-Aveyron). A theater professional for more than 20 years, she carried out most of her work in Paris and the Paris region. She arrived in Aveyron (southern France) five years ago. She has worked with several directors as an actress, performing for the stage as well as for radio (radio plays for France Culture-Radio Nacional). As a director, she has worked with a great many groups of every style and every age. She has also taught theater within institutional structures (theater practice workshops at the university of performance in Valence, workshops at the National Theater school "La Comédie de Valence," theater practice options within the artistic baccalaureate…) as well as within independent structures — theater companies, professional schools for training in theater and musical performance, MJC (community education centers)…
 
 In January 2019 she received the annual Aveyron Talents award, in the creation category.
+
+## Related links
+
+- [Música Naranja · video](https://vimeo.com/786540902)
+- [Fluxclub 2021-22 · Antic Teatre, Barcelona](https://www.anticteatre.com/events/event/habitual-video-team-fluxclub-2021-22-11/?lang=es)

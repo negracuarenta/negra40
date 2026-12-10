@@ -76,3 +76,9 @@ Es sobre este último punto que pensamos que el proyecto se enlaza con nuevas in
 - Liebenberg, L. (2006). "Persistence Hunting by Modern Hunter‐Gatherers". *Current Anthropology*, 47(6), 1017–1026.
 - Trimble, M., Charrier, I. (2011). "Individuality in South American sea lion (*Otaria flavescens*) mother–pup vocalizations". *Mammalian Biology*.
 - Virgili, Martín (2022). "De lobos, lobas, identidades y contradicciones". Mar del Plata: Universidad Tecnológica Nacional. [Ver en línea](https://ceac.mdp.utn.edu.ar/proyectos/los-otros-lobos/)
+
+## Enlaces relacionados con el proyecto
+
+- [Rugido – sentido · material de avance](https://vimeo.com/1249663730)
+- [Roar – Meaning · video](https://vimeo.com/911138093)
+- [Rugido – sentido · CEAC, UTN Mar del Plata](https://ceac.mdp.utn.edu.ar/proyectos/rugido-sentido/)

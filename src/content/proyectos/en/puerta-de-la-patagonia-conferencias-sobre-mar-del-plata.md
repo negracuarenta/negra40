@@ -54,3 +54,7 @@ The talks were held via videoconference (Zoom); free to attend, with limited spo
 ## Additional material
 
 *Campana – Acantilado* (2020), a sound documentary on the rise of the Los Acantilados neighborhood, by Martín Virgili.
+
+## Related links
+
+- [Puerta de la Patagonia · CEAC, UTN Mar del Plata](https://ceac.mdp.utn.edu.ar/proyectos/puerta-de-la-patagonia/)

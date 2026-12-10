@@ -67,3 +67,7 @@ Con este término denominamos a un sonido extremadamente característico que la 
 - **Producción:** Centro de Arte y Ciencia (CEAC) – UTN Mar del Plata, 5–10 de octubre de 2022
 
 Facultad Regional Mar del Plata, Universidad Tecnológica Nacional. Decano: Fernando Scholtus. Vicedecano: Lucas Lani.
+
+## Enlaces relacionados con el proyecto
+
+- [Los otros lobos · CEAC, UTN Mar del Plata](https://ceac.mdp.utn.edu.ar/proyectos/los-otros-lobos/)

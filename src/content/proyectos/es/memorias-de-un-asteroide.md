@@ -52,3 +52,7 @@ Presentamos las músicas y piezas sonoras participantes en una plataforma online
 - *Pendulum movement* — Sergio Merce, Argentina
 - *Marvel Parson* — Martín Virgili, Argentina
 - *Asteroide y temple* — Hernán Vives, Argentina
+
+## Enlaces relacionados con el proyecto
+
+- [Lux propagatione diffundi, de Camila Albarracín · video](https://vimeo.com/676853009)

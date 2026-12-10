@@ -67,3 +67,7 @@ We use this term for an extremely characteristic sound that a female sea lion te
 - **Production:** Centro de Arte y Ciencia (CEAC) – UTN Mar del Plata, October 5–10, 2022
 
 UTN Mar del Plata Regional Faculty. Dean: Fernando Scholtus. Vice Dean: Lucas Lani.
+
+## Related links
+
+- [Los otros lobos · CEAC, UTN Mar del Plata](https://ceac.mdp.utn.edu.ar/proyectos/los-otros-lobos/)

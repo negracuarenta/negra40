@@ -54,3 +54,7 @@ Las charlas fueron por videoconferencia (Zoom), actividad gratuita con límite d
 ## Material adicional
 
 *Campana – Acantilado* (2020), documental sonoro sobre el surgimiento del barrio Los Acantilados, por Martín Virgili.
+
+## Enlaces relacionados con el proyecto
+
+- [Puerta de la Patagonia · CEAC, UTN Mar del Plata](https://ceac.mdp.utn.edu.ar/proyectos/puerta-de-la-patagonia/)

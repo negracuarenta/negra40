@@ -34,6 +34,8 @@ A 46-minute documentary portraying the life of the last artisanal fishermen of t
 
 More information: [mdp.utn.edu.ar/novedad/los-ultimos](https://mdp.utn.edu.ar/novedad/los-ultimos/)
 
-## Press
+## Related links
 
 - ["A documentary tells the story of a vanishing trade: the fishermen of the yellow boats"](https://www.lacapitalmdp.com/documental-cuenta-una-actividad-que-desaparece-la-de-los-pescadores-de-las-lanchas-amarillas/) (in Spanish)
+- [Los últimos (2023) · trailer](https://vimeo.com/916832928)
+- [Los últimos · CEAC, UTN Mar del Plata](https://ceac.mdp.utn.edu.ar/proyectos/los-ultimos/)
